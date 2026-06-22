@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+html {
+    scroll-behavior: smooth; 
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif; 
+}
+
+
+.header-container {
+    display: flex; 
+    align-items: center; 
+    height: 100px;
+    width: 100%;
+    background-color: aqua;
+    padding: 0 40px; 
+}
+
+
+#img-wrapper {
+    flex: 1;            
+    display: flex;
+    justify-content: flex-start; 
+}
+
+#img {
+    height: 70px;
+    width: auto;         
+}
+
+
+#navbar {
+    flex: 2;            
+    text-align: center;  
+    color: #222;
+    font-size: 14px;     
+    letter-spacing: 1.2px;
+    white-space: nowrap;
+}
+
+
+#nav-wrapper {
+    flex: 1;             
+    display: flex;
+    justify-content: flex-end; 
+}
+
+#nav {
+    display: flex;       
+    gap: 20px;           
+}
+
+#nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+#nav a:hover {
+    color: #0056b3;     
+}
+#About-wrapper{
+    width:700px;
+    margin: 30px auto;
+    height:500px;
+    background-color: bisque;
+    padding: 10px;
+}
+#ABOUT{
+    display: flex;
+    justify-content: center;
+    padding: 10PX;
+    gap: 12px;
+}
+#contact-wrapper{
+    width:700px;
+    margin: 30px auto;
+    height:600px;
+    background-color: bisque;
+    padding: 10px;
+}
+#skills-wrapper{
+    width:700px;
+    margin: 30px auto;
+    height:870px;
+    background-color: bisque;
+    padding: 10px;
+}
+#project-wrapper{
+    width:700px;
+    margin: 30px auto;
+    height:1170px;
+    background-color: bisque;
+    padding: 10px;
+}
+#home-wrapper {
+    background-image: url("asset/pic.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px;
+    min-height: 500px;
+}
+#skills{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    color:crimson
+}
+#projects{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    color:crimson
+}
+#Abouts{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    color:crimson
+}
+#contacts{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    color:crimson
+}
